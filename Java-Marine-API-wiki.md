@@ -18,3 +18,4 @@
 7. register your brand new parser in `net.sf.marineapi.nmea.parser.SentenceFactory` by using `registerParser(String, Class)` method
 8. `net.sf.marineapi.nmea.io.SentenceReader` will now dispatch instances of your parser whenever it reads a matching sentence
 9. factory methods `createParser(String)` and `createParser(TalkerId, String)` can be used to parse sentences without reader
+10. share your creation with Marine API and get fame!
