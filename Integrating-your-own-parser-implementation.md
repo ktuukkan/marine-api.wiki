@@ -1,5 +1,3 @@
-## Writing a parser for your lovemost sentence type that isn't supported
-
 1. study the source code of parsers provided in library
    * if you got the idea, stop reading and start coding
 2. define interface for your sentence by extending `net.sf.marineapi.nmea.sentence.Sentence`
