@@ -1,4 +1,4 @@
-Although marine-api provides a number of sentence parsers, you may also write a parser yourself and add it in the SentenceFactory class as needed. Here's how to do it step-by-step:
+Although marine-api already provides several sentence parsers, you may also write a parser yourself and integrate it in the library. Here's how:
 
 1. First, study the source code of provided parsers to get a general idea.
 
