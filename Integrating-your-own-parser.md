@@ -15,3 +15,5 @@ Although marine-api already provides several sentence parsers, you may also writ
 7. Register your parser in `net.sf.marineapi.nmea.parser.SentenceFactory` by using `registerParser(String, Class)` method. This should be done only once, preferably during the application init phase.
 
 8. `net.sf.marineapi.nmea.io.SentenceReader` should now dispatch instances of your parser whenever it reads a matching sentence. Also, factory methods `createParser(String)` and `createParser(TalkerId, String)` can be used to parse sentences without the reader.
+
+9. Add a test class in src/test/java in `net.sf.marineapi.nmea.parser`.
